@@ -7,7 +7,7 @@
 6. Used the ssh format to access the root web directory.
 7. Browsed the directory to find the hidden file. (risk_acceptance_form.txt)
 
-#My Reflection
+# My Reflection
 
 From the steps taken to gain SSH access, I believe the critical steps were discovering and researching the vulnerabilities of the Apache server, so that we could then use SSH to infiltrate the server. 
 
