@@ -6,3 +6,9 @@
 <img width="850" height="600" alt="image" src="https://github.com/user-attachments/assets/c2b950ef-6884-4877-9eb4-a58e0c9bb457" />
 <br>
 * The resulting "attack" from the code. 
+<br>
+<hr>
+## Reflection 
+* This vulnerability would be placed under the A05:2025 Injection category, as I have injected a HTML/JS script that executes in a webpage. 
+* Data breaches, account theft, impersonation, and control of the hosting server are all possible consequences of a file upload XSS attack. 
+* This can be prevented by hosting the content on a separate domain so the script won't have access to any content from your domain.
