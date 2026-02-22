@@ -8,7 +8,10 @@ Created HTML code utilizing a javascript alert that will be uploaded to the test
 The resulting "attack" from the code. 
 <br>
 <hr>
-## Reflection 
+<h2> Reflection </h2> 
+<br>
 This vulnerability would be placed under the A05:2025 Injection category, as I have injected a HTML/JS script that executes in a webpage. 
+<br>
 Data breaches, account theft, impersonation, and control of the hosting server are all possible consequences of a file upload XSS attack. 
+<br>
 This can be prevented by hosting the content on a separate domain so the script won't have access to any content from your domain.
